@@ -1,0 +1,11 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+# Static HTML: nothing to install or build, so there is no build command.
+[build]
+  publish = "."
+
+# Serve the app at the site's home page. If an index.html is added, it wins.
+[[redirects]]
+  from = "/"
+  to = "/praise_flow_studio_setlist_band_arrangement_builder.html"
+  status = 200
